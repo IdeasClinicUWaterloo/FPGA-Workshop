@@ -6,8 +6,8 @@ Before we do anything, you need to download and open the skeleton project in Qua
 
 ## 1. Download the ZIP file
 To begin the workshop, download and unzip the skeleton project file, that is available:
-- for Cyclone V, [here](pong_cyclone-v_skeleton.zip).
-- for De10-Lite, [here](pong_de10-lite_skeleton.zip).
+- for Cyclone V, [here](../pong_cyclone-v_skeleton.zip).
+- for De10-Lite, [here](../pong_de10-lite_skeleton.zip).
 
 
 **Note:** GitHub may display a message saying the file is too large to preview, but this is expected so you can feel free to ignore and continue to download the file.
