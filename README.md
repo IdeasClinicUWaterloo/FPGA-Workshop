@@ -42,7 +42,7 @@ Each section will introduce you to several key concepts that will help you build
 2. [IP Core - Phase-Locked Loop (for Cyclone - V)](02A_phase_locked_loop_cyclone-v.md) OR [IP Core - Phase-Locked Loop (for De10-Lite)](02B_phase_locked_loop_de10-lite.md)
 
 ### Setting Up Video 
-3. [Overview: Setting Up Video over HDMI](video_hdmi/03A_video_hdmi_overview_cyclone-v.md) OR [Overview: Setting Up Video over HDMI](video_hdmi/03B_video_vga_overview_de10-lite.md)
+3. [Overview: Setting Up Video over HDMI](video_hdmi/03A_video_hdmi_overview_cyclone-v.md) OR [Overview: Setting Up Video over VGA](video_hdmi/03B_video_vga_overview_de10-lite.md)
 4. [Instantiating Modules](video_hdmi/04_instantiate_pll.md)
 5. [Instantiating Local Modules](video_hdmi/05_instantiate_local_modules.md)
 6. [Connecting the FPGA to a VGA/HDMI Monitor](video_hdmi/06_display_over_hdmi.md)
