@@ -1,0 +1,13 @@
+// decides whether the current pixel is inside a rectangle
+// (template for Step 7: students fill in the ports and the logic)
+
+module rect_display (
+	// Fill in your input and output signals here
+);
+
+	always_comb begin
+		// Fill in your logic here
+		// Use an if statement to set lit to 1 when hcount and vcount are within the bounds
+	end
+
+endmodule

@@ -1,0 +1,47 @@
+// main top module for hdmi pong on the c5g board with adv7513 transmitter
+// key0/key1 = player 1 up/down, key2/key3 = player 2 up/down
+// reset is moved to the cpu_reset_n pushbutton
+
+module hdmi_top (
+	input  logic        CLOCK_50_B5B,	// 50 mhz main board clock
+
+	input  logic        CPU_RESET_n,	// pushbutton reset, active-low
+	input  logic [3:0]  KEY,			// player control pushbuttons, active low
+	input  logic [9:0]  SW,				// toggle switches for game-speed control
+
+	// The following signals are directly connected to the ADV7513 transmitter
+	output logic [23:0] HDMI_TX_D,		// rgb pixel data
+	output logic        HDMI_TX_DE,		// data enable
+	output logic        HDMI_TX_HS,		// horizontal sync
+	output logic        HDMI_TX_VS,		// vertical sync
+	output logic        HDMI_TX_CLK,	// pixel clock
+
+	// The following signals are used for I2C communication with the ADV7513 transmitter
+	inout  wire         I2C_SDA,		// i2c data (bidirectional: both sides drive it)
+	output logic        I2C_SCL			// i2c clock
+);
+
+	// pll_74mhz signals
+
+	// video timing signals
+
+	// renderer signals
+
+	// game logic signals
+
+
+	// drive reset active-high
+
+	// pll_74mhz instantiation
+
+	// video timing instantiation
+
+	// i2c instantiation
+
+	// renderer instantiation
+
+	// game_logic instantiation
+
+	// wiring HDMI tx to generated video signals
+
+endmodule

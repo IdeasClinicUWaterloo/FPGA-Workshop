@@ -1,0 +1,42 @@
+// main top module for VGA pong on the DE10-Lite (MAX 10) board
+// SW0 = left paddle  (up = 1 moves up, down = 0 moves down)
+// SW1 = right paddle (up = 1 moves up, down = 0 moves down)
+// KEY0 = reset (push-button, active-low)
+
+module vga_top (
+    input  logic        MAX10_CLK1_50,  // 50 MHz main board clock
+
+    input  logic [1:0]  KEY,            // push-buttons, active-low (KEY[0] = reset)
+    input  logic [9:0]  SW,             // toggle switches (SW[0], SW[1] = paddles)
+
+    // The following signals go straight to the VGA connector
+    // (the DE10-Lite turns each 4-bit colour into an analogue voltage with resistors)
+    output logic [3:0]  VGA_R,          // red   (4 bits)
+    output logic [3:0]  VGA_G,          // green (4 bits)
+    output logic [3:0]  VGA_B,          // blue  (4 bits)
+    output logic        VGA_HS,         // horizontal sync
+    output logic        VGA_VS          // vertical sync
+);
+
+    // pll_74mhz signals
+
+    // video timing signals
+
+    // renderer signals
+
+    // game logic signals
+
+
+    // drive reset active-high
+
+    // pll_74mhz instantiation
+
+    // video timing instantiation
+
+    // renderer instantiation
+
+    // game_logic instantiation
+
+    // wiring VGA outputs to generated video signals
+
+endmodule
