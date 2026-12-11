@@ -109,7 +109,7 @@ The `lit` output from `rect_display` tells you whether the current pixel is insi
 
 Compile and upload your program to the board. If it is working correctly, the board should be displaying a rectangle similar to this:
 
-**[INSERT SCREENSHOT: Rectangle on the monitor]**
+![**\[INSERT SCREENSHOT: Rectangle on the monitor\]**](../assets/rectangle_display.png)
 
 The above example has a rectangle with the following bounds:
 - `x1`: 610 pixels

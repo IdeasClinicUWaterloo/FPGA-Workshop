@@ -20,13 +20,13 @@ Click the **Download** button in the top-right corner to download the ZIP file.
 
 ## 2. Open the Project
 
-Go to Quartus and open the project. If you have forgotten how to open projects in Quartus you can refer to [the Introductory FPGA Workshop](../../Introductory%20Workshop/01_project_setup.md/#Project%20Setup%20for%20Activities%201-3).
+Go to Quartus and open the project. If you have forgotten how to open projects in Quartus you can refer to [the Introductory FPGA Workshop](https://github.com/IdeasClinicUWaterloo/FPGA-Workshop/blob/d409c8767ecffe856047f44dd109682b47c48676/intro_workshop/README.md).
 
 ## 3. Verify that you have all the needed files
 
 The file explorer in Quatus should look like this: 
 
-![File directory](../assets/file_directory.png)
+[ INSERT ]
 
 More information about what each file does and how they work will be shared as we go through this workshop. 
 

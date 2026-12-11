@@ -55,7 +55,7 @@ assign HDMI_TX_D   = rgb;
 
 Compile and upload your program to the board. This may take a moment. If it is working correctly, the board should be displaying a completely white screen.
 
-**[INSERT SCREENSHOT: White screen on the monitor]**
+![WHITE SCREEN](../assets/white_screen.png)
 
 #### Helpful note
 
@@ -124,7 +124,7 @@ rgb[23:16] = vcount_vec[7:0];
 ### 3. Compile and Verify
 Compile and upload your program to the board. This may take a while. If it is working correctly, the board should be displaying a test pattern:
 
-**[INSERT SCREENSHOT: Example test pattern on the monitor]**
+![TEST PATTERN](../assets/test_pattern.png)
 
 This screenshot is displaying the provided example test pattern but you can also just display a different solid colour or something else if you wish.
 
